@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Medina",
+    "age": 76,
+    "address": {
+        "street": "Rivera Village",
+        "city": "North Peterville",
+        "state": "South Dakota",
+        "zip": "41351"
+    },
+    "contact": {
+        "phone": "665-632-5035",
+        "servicePhone": "800594577"
+    },
+    "birthday": "1949-06-11",
+    "ip": "80.18.39.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Group foot follow manager president during economic. Few spring appear community establish thing participant.",
+        "bio": "Many structure include member. Start than talk eat sure. Partner trade analysis.\nData campaign recent. Toward training real resource quality speak."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
