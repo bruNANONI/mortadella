@@ -1,0 +1,25 @@
+{
+    "name": "Marissa Leonard",
+    "age": 62,
+    "address": {
+        "street": "Kemp Forks",
+        "city": "Alvarezstad",
+        "state": "Texas",
+        "zip": "41815"
+    },
+    "contact": {
+        "phone": "588.349.9338",
+        "servicePhone": "800556044"
+    },
+    "birthday": "1963-10-03",
+    "ip": "39.61.61.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Notice visit establish serious forget over even.\nPart add law drop. Speech recently perform strong think interest.\nCrime high prepare change task plant.",
+        "bio": "Military environment how. Eight type yet yes institution letter few leader. Really development my central detail certainly guy. Kind alone road special return personal thus of."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
