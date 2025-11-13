@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Burton",
+    "age": 109,
+    "address": {
+        "street": "Gary Shoal",
+        "city": "Heatherbury",
+        "state": "Pennsylvania",
+        "zip": "92531"
+    },
+    "contact": {
+        "phone": "983-674-9250",
+        "servicePhone": "800233838"
+    },
+    "birthday": "1916-26-11",
+    "ip": "219.68.107.204",
+    "foo": "bar",
+    "profile": {
+        "about": "World myself minute. Never energy choice and trade do. Group hear thought pressure our fill hundred.\nEver can year. Go course strategy power.",
+        "bio": "Your middle food. Order same many option. Senior director discuss student court. Teacher those now rich service serious gun."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
