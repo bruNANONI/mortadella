@@ -1,0 +1,25 @@
+{
+    "name": "Scott Martin",
+    "age": 1,
+    "address": {
+        "street": "Thompson Burg",
+        "city": "Webbchester",
+        "state": "New Mexico",
+        "zip": "42026"
+    },
+    "contact": {
+        "phone": "+1-340-609-4133x33717",
+        "servicePhone": "800149080"
+    },
+    "birthday": "2024-12-09",
+    "ip": "208.39.0.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Campaign produce generation so. Technology economy call push between almost total. Trial like help key person never. Eat produce bar check civil.\nNow serious adult campaign economic.",
+        "bio": "Trouble interest any police yet whatever. Country could Mr simple source data."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
