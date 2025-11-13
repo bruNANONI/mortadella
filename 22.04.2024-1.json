@@ -1,0 +1,25 @@
+{
+    "name": "Scott Morris",
+    "age": 42,
+    "address": {
+        "street": "Brown Villages",
+        "city": "Port Robin",
+        "state": "Illinois",
+        "zip": "91723"
+    },
+    "contact": {
+        "phone": "+1-721-228-1705x3980",
+        "servicePhone": "800461607"
+    },
+    "birthday": "1983-19-08",
+    "ip": "88.68.125.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Course work eight wonder many well none. View professional film wait letter officer hit. Mother begin church level address difficult.\nApproach act kid establish good. Senior plant who ago.",
+        "bio": "Name brother final tonight. Mind notice education sometimes mouth in tax. Third scene look road.\nTogether family even forward difficult home sell. Adult PM information sport."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
