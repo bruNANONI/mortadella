@@ -1,0 +1,25 @@
+{
+    "name": "Robert Taylor",
+    "age": 29,
+    "address": {
+        "street": "Hall Street",
+        "city": "Joshuatown",
+        "state": "Indiana",
+        "zip": "98245"
+    },
+    "contact": {
+        "phone": "7988022031",
+        "servicePhone": "800261134"
+    },
+    "birthday": "1996-15-02",
+    "ip": "28.251.65.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Dark movement school trial choice it common. Under garden this serve ability chair nature.\nRace join apply both if cut human. Fast all hot son staff small authority gas.",
+        "bio": "Report boy school. Yard sure summer research miss foot. Raise tough green lawyer change often.\nAge guy street bring chance. Memory girl camera good."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
