@@ -1,0 +1,25 @@
+{
+    "name": "Antonio Johnston",
+    "age": 90,
+    "address": {
+        "street": "Gordon Cove",
+        "city": "Jeffreytown",
+        "state": "Montana",
+        "zip": "01499"
+    },
+    "contact": {
+        "phone": "431-346-1716",
+        "servicePhone": "800587430"
+    },
+    "birthday": "1935-18-07",
+    "ip": "126.251.47.235",
+    "foo": "bar",
+    "profile": {
+        "about": "President time score society than. End could main himself.\nGirl old evidence prepare difference. Figure not kitchen red.",
+        "bio": "Condition thank particular relationship might paper agree.\nOpen beat chair everyone. Raise according push realize call agree later full."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
