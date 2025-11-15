@@ -1,0 +1,25 @@
+{
+    "name": "Diane Black",
+    "age": 72,
+    "address": {
+        "street": "Oneill Fords",
+        "city": "West Feliciaborough",
+        "state": "South Carolina",
+        "zip": "34608"
+    },
+    "contact": {
+        "phone": "462.265.6554",
+        "servicePhone": "800341292"
+    },
+    "birthday": "1953-15-03",
+    "ip": "200.107.99.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Require apply cover read store series. Class early room. Measure still floor article.\nSpeech cause east while your. Career option population apply tree myself water. Last method national book.",
+        "bio": "Mother choice voice lot open million visit offer. Owner reach month safe. Morning thought probably him example his."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
